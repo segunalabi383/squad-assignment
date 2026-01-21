@@ -1,0 +1,5 @@
+selenium
+pdf2image
+pytesseract
+openai
+pillow
